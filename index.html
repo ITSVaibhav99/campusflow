@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFlow — Your College Life, Organized</title>
+  <meta name="description" content="Keep assignments, deadlines, study plans and campus activities in one simple, premium workspace.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVBAR
+       ========================================== -->
+  <header class="navbar" id="home">
+    <div class="container nav-container">
+      <a href="#home" class="logo">CampusFlow</a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Preview</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li>
+            <a href="#dashboard" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">
+              Get Started
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <!-- Sun Icon (for dark theme) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+          </svg>
+          <!-- Moon Icon (for light theme) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="menu-btn" aria-label="Open navigation menu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="badge">Designed for Students</span>
+        <h1 class="hero-title">College gets chaotic. CampusFlow keeps it together.</h1>
+        <p class="hero-subtitle">
+          Keep assignments, deadlines, study plans and campus activities in one simple, premium workspace.
+        </p>
+        <div class="hero-cta">
+          <a href="#dashboard" class="btn btn-primary">Explore Dashboard</a>
+          <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+        </div>
+      </div>
+
+      <!-- Mock Dashboard Interface -->
+      <div class="mock-dashboard">
+        <div class="mock-header">
+          <div class="mock-profile">
+            <div class="mock-avatar">SD</div>
+            <div>
+              <p class="mock-name">Student Dashboard</p>
+              <p class="mock-role">Semester 6</p>
+            </div>
+          </div>
+          <span class="mock-badge">Active Session</span>
+        </div>
+
+        <div class="mock-sections">
+          <div class="mock-card">
+            <h4>Today's Tasks</h4>
+            <p class="mock-stats-value" id="hero-pending-tasks">4 Tasks Pending</p>
+            <div class="task-item">
+              <input type="checkbox" id="hero-task-checkbox">
+              <span id="hero-task-label">DSA Assignment</span>
+            </div>
+          </div>
+          <div class="mock-card">
+            <h4>Next Exam</h4>
+            <p style="color: var(--danger);" class="mock-stats-value">DBMS Test</p>
+            <p style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal; margin-top: 4px;">Tomorrow, 10:00 AM</p>
+          </div>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-header">
+            <span>Weekly Target Progress</span>
+            <span id="hero-percent-text">0%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="hero-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PRODUCT PREVIEW SECTION
+       ========================================== -->
+  <section id="about" class="section reveal product-preview-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Visual Walkthrough</span>
+        <h2>The Full Interface Preview</h2>
+        <p>Take a closer look at the structured desktop dashboard workspace layout.</p>
+      </div>
+
+      <div class="product-preview">
+        <div class="preview-grid">
+          <div class="preview-left">
+            <div class="schedule-widget">
+              <h4>Today's Class Schedule</h4>
+              <div class="schedule-item">
+                <div class="schedule-info">
+                  <h5>Data Structures & Algorithms</h5>
+                  <p>Lec 204 • Prof. Sen</p>
+                </div>
+                <span class="schedule-time">09:30 AM</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-info">
+                  <h5>Database Management Systems</h5>
+                  <p>Lab Room 3 • Prof. Gupta</p>
+                </div>
+                <span class="schedule-time">11:15 AM</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-info">
+                  <h5>Software Engineering Principles</h5>
+                  <p>Lec 102 • Prof. Mehta</p>
+                </div>
+                <span class="schedule-time">02:30 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-right">
+            <div class="schedule-widget">
+              <h4>Upcoming Academic Milestones</h4>
+              <div class="schedule-item">
+                <div class="schedule-info">
+                  <h5>DBMS Practical Lab Exam</h5>
+                  <p>Weight: 15% of total grade</p>
+                </div>
+                <span class="schedule-time" style="color: var(--danger);">Oct 20</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-info">
+                  <h5>Software Project Prototype V1</h5>
+                  <p>Group Submission</p>
+                </div>
+                <span class="schedule-time" style="color: var(--warning);">Oct 27</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FEATURES SECTION
+       ========================================== -->
+  <section id="features" class="section reveal features-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Core Modules</span>
+        <h2>Everything you need to succeed</h2>
+        <p>Simple tools to manage assignments, plan study sessions, and tracking goals without complexity.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+            </svg>
+          </div>
+          <h3>Assignment Tracking</h3>
+          <p>Keep upcoming homework, lab submissions, and reports visible. Never miss a deadline again.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3>Study Planning</h3>
+          <p>Schedule reading sessions, revision tasks, and exams preparation cleanly throughout your week.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3>Campus Events</h3>
+          <p>Organize hackathons, guest seminars, club meetups, and academic calendar dates in a central place.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+          </div>
+          <h3>Progress Tracking</h3>
+          <p>Calculate completion rates, visualize metrics, and build consistent habits day by day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE DASHBOARD SECTION
+       ========================================== -->
+  <section id="dashboard" class="section dashboard-section reveal">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Live Interaction</span>
+        <h2>Try CampusFlow Live</h2>
+        <p>Complete tasks below and watch the metrics and target progress bars update automatically.</p>
+      </div>
+
+      <div class="dashboard-layout">
+        <!-- Main Panel: Tasks List -->
+        <div class="dashboard-main">
+          <div class="dashboard-header-row">
+            <h3>Today's Assignments & Study Schedule</h3>
+            <span class="badge" style="margin-bottom: 0;">Sprint #1</span>
+          </div>
+
+          <!-- Live Metrics Bar -->
+          <div class="dashboard-stats-grid">
+            <div class="stat-box">
+              <p class="stat-label">Remaining Tasks</p>
+              <p class="stat-value" id="stat-remaining">4</p>
+            </div>
+            <div class="stat-box">
+              <p class="stat-label">Completed Tasks</p>
+              <p class="stat-value" id="stat-completed">0</p>
+            </div>
+            <div class="stat-box">
+              <p class="stat-label">Progress</p>
+              <p class="stat-value" id="stat-progress-text">0%</p>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="progress-container" style="margin-bottom: 32px;">
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="dashboard-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Tasks list container -->
+          <div class="task-list">
+            <!-- Task 1 -->
+            <div class="task-item-card">
+              <div class="task-info">
+                <div class="task-checkbox-wrapper">
+                  <div class="task-checkbox-mock">✓</div>
+                </div>
+                <div>
+                  <p class="task-title">Complete DSA Assignment</p>
+                  <p class="task-meta">Practical Lab Submission • High Priority</p>
+                </div>
+              </div>
+              <button class="btn-complete">Mark Complete</button>
+            </div>
+
+            <!-- Task 2 -->
+            <div class="task-item-card">
+              <div class="task-info">
+                <div class="task-checkbox-wrapper">
+                  <div class="task-checkbox-mock">✓</div>
+                </div>
+                <div>
+                  <p class="task-title">Review DBMS Notes</p>
+                  <p class="task-meta">Relational Algebra • Quiz Preparation</p>
+                </div>
+              </div>
+              <button class="btn-complete">Mark Complete</button>
+            </div>
+
+            <!-- Task 3 -->
+            <div class="task-item-card">
+              <div class="task-info">
+                <div class="task-checkbox-wrapper">
+                  <div class="task-checkbox-mock">✓</div>
+                </div>
+                <div>
+                  <p class="task-title">Prepare Presentation</p>
+                  <p class="task-meta">Software Engineering • Seminar Project</p>
+                </div>
+              </div>
+              <button class="btn-complete">Mark Complete</button>
+            </div>
+
+            <!-- Task 4 -->
+            <div class="task-item-card">
+              <div class="task-info">
+                <div class="task-checkbox-wrapper">
+                  <div class="task-checkbox-mock">✓</div>
+                </div>
+                <div>
+                  <p class="task-title">Read Big Data Chapter</p>
+                  <p class="task-meta">Hadoop Ecosystem • Reference Reading</p>
+                </div>
+              </div>
+              <button class="btn-complete">Mark Complete</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Widget panel -->
+        <div class="dashboard-sidebar">
+          <!-- Calendar widget -->
+          <div class="sidebar-widget">
+            <h3>Campus Calendar</h3>
+            <div class="event-list">
+              <div class="event-item">
+                <div class="event-date-box">
+                  <span class="month">Oct</span>
+                  <span class="day">12</span>
+                </div>
+                <div class="event-details">
+                  <h4>Smart Campus Hackathon</h4>
+                  <p>Main Auditorium • 09:00 AM</p>
+                </div>
+              </div>
+
+              <div class="event-item">
+                <div class="event-date-box">
+                  <span class="month">Oct</span>
+                  <span class="day">18</span>
+                </div>
+                <div class="event-details">
+                  <h4>DBMS Expert Talk</h4>
+                  <p>Seminar Hall A • 02:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tip widget -->
+          <div class="sidebar-widget">
+            <h3>Study Strategy Tip</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              "Spaced repetition works. Review new lecture topics within 24 hours to reinforce relational pathways."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       HOW IT WORKS SECTION
+       ========================================== -->
+  <section id="how-it-works" class="section reveal how-it-works-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Workflow</span>
+        <h2>How CampusFlow Keeps It Together</h2>
+        <p>Three straightforward steps to take control of your college schedules.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-step">
+          <div class="step-number">01</div>
+          <h3>Add Your Tasks</h3>
+          <p>Input homework, labs, exams, and event dates easily through the dashboard.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step">
+          <div class="step-number">02</div>
+          <h3>Organize Your Week</h3>
+          <p>Prioritize items, assign targets, and categorize based on subject subjects.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step">
+          <div class="step-number">03</div>
+          <h3>Track Your Progress</h3>
+          <p>Mark assignments completed, see stats build, and celebrate targets met.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CTA SECTION
+       ========================================== -->
+  <section class="section cta-section reveal">
+    <div class="container text-center">
+      <span class="badge">Get Organized</span>
+      <h2 class="cta-title">Ready to coordinate your semester?</h2>
+      <p class="cta-subtitle">Start tracking your classes, assignments, and study sessions in one clean workspace.</p>
+      <a href="#dashboard" class="btn btn-primary" style="padding: 14px 32px; font-size: 1rem; border-radius: var(--radius-md);">
+        Explore Live Dashboard
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <a href="#home" class="logo">CampusFlow</a>
+          <p>College gets chaotic. CampusFlow keeps it together.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Preview</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CampusFlow</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SECRET EASTER EGG MODAL
+       ========================================== -->
+  <div id="egg-modal" class="egg-modal" aria-modal="true" role="dialog">
+    <div class="egg-modal-content">
+      <div class="egg-icon">🎉</div>
+      <h2>You found the CampusFlow secret!</h2>
+      <p>Looks like you're paying attention. Keep exploring. 🚀</p>
+      <button id="close-egg-modal" class="btn btn-primary" style="position: relative; z-index: 20;">Awesome!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
